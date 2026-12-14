@@ -4,7 +4,7 @@ A reusable asset library for badminton projects in Unity. It includes six rigged
 
 ## Download
 
-Get the complete Unity project from the [latest release](https://github.com/quindn/open-badminton-assets/releases/latest). This repository tracks the editor tools and a small set of sample assets. The release contains the full library.
+Get the complete Unity project from the [latest release](https://github.com/quindn/open-badminton-assets/releases/latest). This repository tracks the editor tools and a small set of sample assets. The release contains two ZIPs. Extract both to the same destination and merge the project folders for the complete public library.
 
 ## Quick start
 
@@ -22,4 +22,4 @@ Character materials target the Built-in Render Pipeline. Several clips require a
 
 ## Tiếng Việt
 
-Tải dự án tại trang Releases, giải nén rồi mở bằng Unity Hub. Nhân vật có rig nằm trong `Assets/Characters/Prefabs`. Các động tác được chia nhóm trong `Assets/Animation`. Kho này phát hành thư viện tài nguyên và công cụ dựng tư thế. Dữ liệu vận hành trò chơi, hình nhận diện và atlas phông chữ riêng đã được lược khỏi gói công khai.
+Tải dự án tại trang Releases, giải nén rồi mở bằng Unity Hub. Nhân vật có rig nằm trong `Assets/Characters/Prefabs`. Các động tác được chia nhóm trong `Assets/Animation`. Kho này phát hành thư viện tài nguyên và công cụ dựng tư thế. Tải cả hai tệp ZIP và giải nén vào cùng một chỗ để có cả dữ liệu, bản dịch và ảnh bổ sung. Phông chữ và hình nhận diện cần xác minh quyền phân phối được liệt kê trong ASSET-NOTICES.txt.
